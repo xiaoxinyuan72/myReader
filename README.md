@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Reader
 
 一个极简的本地 TXT 电子书阅读器（Electron + React + Vite）。
@@ -33,3 +34,7 @@ npm run smoke               # Electron 全链路冒烟测试
 
 - 书籍元数据：`electron-store`（应用数据目录）
 - 正文：`应用数据目录/books/<id>.txt`（统一 UTF-8）
+=======
+# myReader
+WorkBuddy生成的阅读器
+>>>>>>> 74fe86ebbc2fbd6c6292e8e16361293d877a22d3
